@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>StockPeek 隐私政策</title>
+<meta name="description" content="StockPeek Chrome 扩展隐私政策，说明自选行情、到价提醒、第三方行情查询以及本地数据的保留与删除。">
+<style>
+:root{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:#172529;background:white;--teal:#006d60;--rule:#dfe7e6}
+*{box-sizing:border-box}
+body{margin:0}
+.wrap{width:min(66rem,90%);margin-inline:auto}
+header{border-bottom:1px solid var(--rule)}
+.brand{display:flex;align-items:center;gap:.75rem;padding:1.1rem 0;font-weight:700;font-size:1.25rem;letter-spacing:-.035em}
+.brand span{font-weight:450;font-size:.875rem;letter-spacing:0;color:#526463;border-left:1px solid #c6d5d1;padding-left:.8rem}
+svg{color:var(--teal)}
+main{padding:clamp(2rem,5vw,4.5rem) 0 2rem;display:grid;grid-template-columns: minmax(0,1fr) 13rem;gap:clamp(3rem,7vw,6rem);align-items:start}
+nav{grid-column:2;grid-row:1;position:sticky;top:2rem;padding-left:1.4rem;border-left:1px solid var(--rule);margin:.6rem 0}
+nav b{display:block;font-size:.875rem;margin-bottom:.75rem}
+a{color:var(--teal);text-underline-offset:.24em}
+nav a{display:block;width:fit-content;font-size:.9375rem;line-height:1.6;padding:.375rem 0;text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline}
+article{grid-column:1;grid-row:1;min-width:0;overflow-wrap:anywhere;line-break:strict}
+h1{font-size:clamp(1.875rem,4vw,2.65rem);line-height:1.3;letter-spacing:-.025em;margin:0 0 .65rem; font-weight:720}
+.version{font-size:.9375rem;color:var(--teal);font-variant-numeric:tabular-nums}
+p,ul{font-size:1.0625rem;line-height:1.95;color:#37474b;margin:1rem 0 0}
+.intro{margin-top:1.65rem}
+section{scroll-margin-top:1.5rem;border-top:1px solid var(--rule);padding:2.1rem 0 0;margin-top:2.1rem}
+h2{font-size:1.35rem;line-height:1.5;margin:0}
+ul{padding-left:1.4rem}
+li{padding-left:.15rem;margin:.55rem 0}
+li::marker{color:var(--teal)}
+strong{color:#172529}
+footer{border-top:1px solid var(--rule);margin-top:1.25rem;padding:1.3rem 0 2.5rem;display:flex;justify-content:space-between;font-size:.9rem;color:#536364}
+@media(max-width:51rem){main{display:block}nav{position:static;border:none;margin:0 0 2rem;padding:0 0 1.1rem;border-bottom:1px solid var(--rule);display:flex;flex-wrap:wrap;gap:.2rem 1rem}nav b{display:none}nav a{font-size:.875rem}p,ul{font-size:1rem}section{margin-top:1.75rem;padding-top:1.7rem}h2{font-size:1.25rem}}
+@media(max-width:30rem){.wrap{width:89%}nav{display:none}}
+@media print{nav,header,footer{display:none}main{display:block}.wrap{width:100%}h2{break-after:avoid}p,ul{font-size:11pt;line-height:1.6}section{margin-top:1rem;padding-top:1rem}}
+</style>
+</head>
+<body id="top">
+<header><div class="wrap brand"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="currentColor"/><path d="M6 22 13 14 18 18 26 9" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>StockPeek <span>Chrome 扩展</span></div></header>
+<main class="wrap">
+<nav aria-label="本页目录"><b>本页目录</b>
+<a href="#local-data">保存在本机的数据</a>
+<a href="#services">行情查询与第三方服务</a>
+<a href="#notifications">通知与屏幕可见信息</a>
+<a href="#deletion">数据保留与删除</a>
+<a href="#contact">联系我们</a>
+</nav>
+<article>
+<h1>StockPeek 隐私政策</h1>
+<div class="version">适用版本 1.0.0.0</div>
+<p class="intro">StockPeek 是一款用于查看自选行情、分析走势和设置到价提醒的 Chrome 扩展。使用这些功能无需注册或登录。扩展不提供交易服务，也不要求您提供证券账户、银行账户、支付信息或交易密码。</p>
+<section id="local-data"><h2>一、保存在本机的数据</h2>
+<p>StockPeek 使用浏览器的本地存储保存自选标的和分组、最近搜索、行情数据源、显示偏好、工具栏角标设置，以及预警的目标价、频率、备注和触发记录。这些数据用于恢复您的清单和设置、显示行情并在本机判断是否触发预警。</p>
+<p>如果扩展本地存储中已有持仓数据，StockPeek 会读取其中的标的、持仓数量和成本价，在本机计算和显示盈亏。查询行情时会发送对应的标的代码，查询请求不包含持仓数量、成本价、预警目标价或备注。</p>
+</section>
+<section id="services"><h2>二、行情查询与第三方服务</h2>
+<p>根据您选择的数据源、标的和功能，扩展会使用 HTTPS 直接向以下服务请求行情。</p>
+<ul>
+<li><strong>东方财富及其行情图片服务</strong>（eastmoney.com、dfcfw.com）提供证券搜索、报价、走势、基金数据和图表图片。</li>
+<li><strong>Yahoo Finance</strong>（query1.finance.yahoo.com）提供证券报价和历史行情。</li>
+<li><strong>币安公共行情服务</strong>（data-api.binance.vision）提供 BTC/USDT 和 ETH/USDT 的报价及 K 线。</li>
+</ul>
+<p>请求可能包含您在扩展内输入的搜索词、标的代码、交易市场、图表周期和时间范围。服务提供方在处理网络请求时可以接收到您的 IP 地址等网络连接信息，并按照各自的隐私政策处理这些信息。请勿在搜索框中输入私人信息。</p>
+<p>Chrome 运行时，即使扩展弹窗已关闭，后台服务也可能定期查询有关指数和标的的报价，用于更新工具栏行情、计算本地汇总或检查预警。扩展不需要读取您正在浏览的其他网页内容或浏览历史。</p>
+</section>
+<section id="notifications"><h2>三、通知与屏幕可见信息</h2>
+<p>如果您启用预警，系统桌面通知可能显示标的名称、目标价、触发价格和您填写的备注。工具栏图标及其悬停提示也可能显示行情或持仓汇总。在共享屏幕或使用共用设备时，请留意这些信息。您可以在扩展设置中关闭角标行情、暂停或删除预警，也可以在操作系统中关闭 Chrome 的桌面通知。</p>
+</section>
+<section id="deletion"><h2>四、数据保留与删除</h2>
+<p>自选、设置和预警等数据保留在当前浏览器的扩展存储中，直至您修改、删除相关内容或卸载扩展。您可以在自选列表中移除标的，在搜索页清空历史记录，在“设置”中的“全部预警”页面管理预警。卸载 StockPeek 会清除该安装实例的扩展本地数据，不会删除第三方服务可能已保存的网络请求记录。</p>
+</section>
+<section id="contact"><h2>五、联系我们</h2>
+<p>如对本政策或数据处理有疑问，请通过 Chrome 应用商店中 StockPeek 详情页列出的开发者联系方式与我们联系。</p>
+</section>
+</article>
+</main>
+<footer class="wrap"><span>StockPeek</span><a href="#top">返回顶部</a></footer>
+</body>
+</html>
